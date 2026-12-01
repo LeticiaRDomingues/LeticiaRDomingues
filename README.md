@@ -7,7 +7,7 @@
 Welcome to my GitHub — where I document my journey through ethical hacking, web security, automation and modern development.
 
 🌐 Portfolio: https://letzlab404.com  
-💼 LinkedIn: https://linkedin.com/in/leticiarosadomingues
+💼 LinkedIn: [https://linkedin.com/in/leticiardomingues](https://www.linkedin.com/in/leticiardomingues/)
 
 ---
 
